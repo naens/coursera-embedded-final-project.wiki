@@ -1,0 +1,43 @@
+# Overview
+This project is for running CP/M on a Raspberry Pi.
+
+# Target Build System
+The project is built with Buildroot.
+
+# Project Goals
+* Learn more about Linux and how to use it
+* Create kernel drivers
+* Work with Buildroot
+* Learn to read source code written by other people
+
+# Diagram![alt](url)
+
+# Hardware Platform
+This project is built for Raspberry Pi Zero.
+For this project I will use a TFTLCD SPI display (3.5 inch KeDei 6.2).
+They keyboard will be an XT keyboard, for which there will be some voltage converting circuitry.
+
+# Open Source Projects Used
+I would like to use CCP/M-86 the source code of which I keep in the following repository: https://gitlab.com/ccpm-86/ccpm.
+As emulator I intend using something minimalistic such [8086tiny](https://github.com/adriancable/8086tiny).
+
+# Previously Discussed Content
+I will use Buildroot, which was used in previous assignments.
+
+# New Content
+* display driver
+* keyboard driver
+* minimize disk space
+* decrease boot time
+
+# Shared Material
+I plan using and adapting my [CCP/M-86 QEMU build project](https://gitlab.com/ccpm-86/ccpm).
+
+# Source Code Organization
+The source code will be here: https://github.com/naens/coursera-embedded-final-project.
+
+## Project members
+* Andrei Nesterov: coding
+
+# Schedule Page
+TBD: Include link to shared schedule wiki page below.
