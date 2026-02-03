@@ -10,7 +10,8 @@ The project is built with Buildroot.
 * Work with Buildroot
 * Learn to read source code written by other people
 
-# Diagram![alt](url)
+# Diagram
+<img width="351" height="361" alt="Coursera Embedded Linux Final Project drawio" src="https://github.com/user-attachments/assets/4e3232e0-2a09-4798-b761-8bd6e6af0ae3" />
 
 # Hardware Platform
 This project is built for Raspberry Pi Zero.
