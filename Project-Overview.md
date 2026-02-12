@@ -26,7 +26,7 @@ As emulator I intend using something minimalistic such [8086tiny](https://github
 I will use Buildroot, which was used in previous assignments.
 
 # New Content
-* display driver
+* display driver: https://github.com/naens/kedei62
 * keyboard driver
 * minimize disk space
 * decrease boot time
