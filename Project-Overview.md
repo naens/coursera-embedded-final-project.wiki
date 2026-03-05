@@ -27,7 +27,7 @@ I will use Buildroot, which was used in previous assignments.
 
 # New Content
 * display driver: https://github.com/naens/kedei62
-* keyboard driver
+* keyboard driver: https://github.com/naens/xt-gpio
 * minimize disk space
 * decrease boot time
 
